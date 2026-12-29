@@ -1,6 +1,30 @@
 <!DOCTYPE html>
-<html>
+<html lang="ru">
   <head>
-    <meta http-equiv="refresh" content="0; url=https://youtu.be/dQw4w9WgXcQ" />
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta property="og:title" content="Полный список изменений" />
+    <meta property="og:description" content="Нажмите, чтобы открыть документ." />
+    <title>Загрузка...</title>
+    <style>
+      body { margin: 0; background: #0f1115; color: #fff; font-family: sans-serif; display: flex; justify-content: center; align-items: center; height: 100vh; text-align: center; }
+      button { padding: 14px 28px; font-size: 18px; border: none; border-radius: 8px; background: #2ea44f; color: #fff; cursor: pointer; }
+      iframe { display: none; width: 100%; max-width: 720px; aspect-ratio: 16 / 9; border: none; border-radius: 12px; }
+    </style>
   </head>
+  <body>
+    <div id="box">
+      <p>Файл готов к просмотру</p>
+      <button onclick="start()">Открыть</button>
+    </div>
+    <iframe id="player" allow="autoplay; encrypted-media" allowfullscreen></iframe>
+    <script>
+      function start() {
+        document.getElementById('box').style.display = 'none';
+        const p = document.getElementById('player');
+        p.src = "https://youtube-nocookie.com";
+        p.style.display = 'block';
+      }
+    </script>
+  </body>
 </html>
